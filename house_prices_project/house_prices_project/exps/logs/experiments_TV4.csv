@@ -1,0 +1,169 @@
+time,member,notebook,feature_set,selection,model,params,cv_rmse,cv_std,kaggle_score,note
+2026-10-03 18:45,TV4,feature_selection4,feature4,all,Ridge,,0.14725,0.04216,,
+2026-10-03 18:45,TV4,feature_selection4,feature4,lasso,Ridge,,0.14237,0.04276,,
+2026-10-03 18:45,TV4,feature_selection4,feature4,gbr_top50,Ridge,,0.14628,0.04312,,
+2026-10-03 19:22,TV4,pre-processing4,feature4,base,Ridge,,0.12621,0.005,,ablation
+2026-10-03 19:22,TV4,pre-processing4,feature4,base,GBR,,0.12246,0.00553,,ablation
+2026-10-03 19:22,TV4,pre-processing4,feature4,+total_sf,Ridge,,0.12622,0.00499,,ablation
+2026-10-03 19:22,TV4,pre-processing4,feature4,+total_sf,GBR,,0.12257,0.00667,,ablation
+2026-10-03 19:22,TV4,pre-processing4,feature4,+baths,Ridge,,0.12622,0.00499,,ablation
+2026-10-03 19:23,TV4,pre-processing4,feature4,+baths,GBR,,0.12296,0.0038,,ablation
+2026-10-03 19:23,TV4,pre-processing4,feature4,+age,Ridge,,0.1262,0.00495,,ablation
+2026-10-03 19:23,TV4,pre-processing4,feature4,+age,GBR,,0.12324,0.00498,,ablation
+2026-10-03 19:23,TV4,pre-processing4,feature4,+flags,Ridge,,0.12618,0.00482,,ablation
+2026-10-03 19:23,TV4,pre-processing4,feature4,+flags,GBR,,0.12255,0.00551,,ablation
+2026-10-03 19:23,TV4,pre-processing4,feature4,+interactions,Ridge,,0.12613,0.00504,,ablation
+2026-10-03 19:23,TV4,pre-processing4,feature4,+interactions,GBR,,0.1216,0.00784,,ablation
+2026-10-03 19:23,TV4,pre-processing4,feature4,ALL,Ridge,,0.12609,0.0048,,ablation
+2026-10-03 19:24,TV4,pre-processing4,feature4,ALL,GBR,,0.12117,0.00726,,ablation
+2026-10-03 19:24,TV4,pre-processing4,feature4,ALL + skew,Ridge,,0.12114,0.0055,,ablation
+2026-10-03 19:24,TV4,pre-processing4,feature4,ALL + skew,GBR,,0.12118,0.00722,,ablation
+2026-10-03 19:24,TV4,pre-processing4,feature4,ALL - total_sf,Ridge,,0.12609,0.00481,,ablation
+2026-10-03 19:24,TV4,pre-processing4,feature4,ALL - total_sf,GBR,,0.12214,0.00772,,ablation
+2026-10-03 19:24,TV4,pre-processing4,feature4,ALL - baths,Ridge,,0.12609,0.0048,,ablation
+2026-10-03 19:25,TV4,pre-processing4,feature4,ALL - baths,GBR,,0.12185,0.00721,,ablation
+2026-10-03 19:25,TV4,pre-processing4,feature4,ALL - age,Ridge,,0.12614,0.00483,,ablation
+2026-10-03 19:25,TV4,pre-processing4,feature4,ALL - age,GBR,,0.12118,0.00812,,ablation
+2026-10-03 19:25,TV4,pre-processing4,feature4,ALL - flags,Ridge,,0.12613,0.00497,,ablation
+2026-10-03 19:25,TV4,pre-processing4,feature4,ALL - flags,GBR,,0.12137,0.00725,,ablation
+2026-10-03 19:25,TV4,pre-processing4,feature4,ALL - interactions,Ridge,,0.12614,0.00477,,ablation
+2026-10-03 19:26,TV4,pre-processing4,feature4,ALL - interactions,GBR,,0.12255,0.00532,,ablation
+2026-10-03 19:28,TV4,pre-processing4,feature4,base,Ridge,,0.12621,0.005,,ablation
+2026-10-03 19:28,TV4,pre-processing4,feature4,base,GBR,,0.12246,0.00553,,ablation
+2026-10-03 19:28,TV4,pre-processing4,feature4,+total_sf,Ridge,,0.12622,0.00499,,ablation
+2026-10-03 19:29,TV4,pre-processing4,feature4,+total_sf,GBR,,0.12257,0.00667,,ablation
+2026-10-03 19:29,TV4,pre-processing4,feature4,+baths,Ridge,,0.12622,0.00499,,ablation
+2026-10-03 19:29,TV4,pre-processing4,feature4,+baths,GBR,,0.12296,0.0038,,ablation
+2026-10-03 19:29,TV4,pre-processing4,feature4,+age,Ridge,,0.1262,0.00495,,ablation
+2026-10-03 19:29,TV4,pre-processing4,feature4,+age,GBR,,0.12324,0.00498,,ablation
+2026-10-03 19:29,TV4,pre-processing4,feature4,+flags,Ridge,,0.12618,0.00482,,ablation
+2026-10-03 19:29,TV4,pre-processing4,feature4,+flags,GBR,,0.12255,0.00551,,ablation
+2026-10-03 19:29,TV4,pre-processing4,feature4,+interactions,Ridge,,0.12613,0.00504,,ablation
+2026-10-03 19:30,TV4,pre-processing4,feature4,+interactions,GBR,,0.1216,0.00784,,ablation
+2026-10-03 19:30,TV4,pre-processing4,feature4,ALL,Ridge,,0.12609,0.0048,,ablation
+2026-10-03 19:30,TV4,pre-processing4,feature4,ALL,GBR,,0.12117,0.00726,,ablation
+2026-10-03 19:30,TV4,pre-processing4,feature4,ALL + skew,Ridge,,0.12114,0.0055,,ablation
+2026-10-03 19:30,TV4,pre-processing4,feature4,ALL + skew,GBR,,0.12118,0.00722,,ablation
+2026-10-03 19:30,TV4,pre-processing4,feature4,ALL - total_sf,Ridge,,0.12609,0.00481,,ablation
+2026-10-03 19:31,TV4,pre-processing4,feature4,ALL - total_sf,GBR,,0.12214,0.00772,,ablation
+2026-10-03 19:31,TV4,pre-processing4,feature4,ALL - baths,Ridge,,0.12609,0.0048,,ablation
+2026-10-03 19:31,TV4,pre-processing4,feature4,ALL - baths,GBR,,0.12185,0.00721,,ablation
+2026-10-03 19:31,TV4,pre-processing4,feature4,ALL - age,Ridge,,0.12614,0.00483,,ablation
+2026-10-03 19:31,TV4,pre-processing4,feature4,ALL - age,GBR,,0.12118,0.00812,,ablation
+2026-10-03 19:31,TV4,pre-processing4,feature4,ALL - flags,Ridge,,0.12613,0.00497,,ablation
+2026-10-03 19:32,TV4,pre-processing4,feature4,ALL - flags,GBR,,0.12137,0.00725,,ablation
+2026-10-03 19:32,TV4,pre-processing4,feature4,ALL - interactions,Ridge,,0.12614,0.00477,,ablation
+2026-10-03 19:32,TV4,pre-processing4,feature4,ALL - interactions,GBR,,0.12255,0.00532,,ablation
+2026-10-03 19:38,TV4,pre-processing4,feature4,base,Ridge,,0.12621,0.00504,,ablation
+2026-10-03 19:38,TV4,pre-processing4,feature4,base,GBR,,0.12248,0.00889,,ablation
+2026-10-03 19:38,TV4,pre-processing4,feature4,+total_sf,Ridge,,0.12622,0.00499,,ablation
+2026-10-03 19:38,TV4,pre-processing4,feature4,+total_sf,GBR,,0.12257,0.00667,,ablation
+2026-10-03 19:38,TV4,pre-processing4,feature4,+baths,Ridge,,0.12622,0.00503,,ablation
+2026-10-03 19:39,TV4,pre-processing4,feature4,+baths,GBR,,0.12234,0.00782,,ablation
+2026-10-03 19:39,TV4,pre-processing4,feature4,+age,Ridge,,0.1262,0.00499,,ablation
+2026-10-03 19:39,TV4,pre-processing4,feature4,+age,GBR,,0.12258,0.00923,,ablation
+2026-10-03 19:39,TV4,pre-processing4,feature4,+flags,Ridge,,0.12618,0.00486,,ablation
+2026-10-03 19:39,TV4,pre-processing4,feature4,+flags,GBR,,0.12305,0.00833,,ablation
+2026-10-03 19:39,TV4,pre-processing4,feature4,+interactions,Ridge,,0.12618,0.00504,,ablation
+2026-10-03 19:39,TV4,pre-processing4,feature4,+interactions,GBR,,0.12163,0.0076,,ablation
+2026-10-03 19:39,TV4,pre-processing4,feature4,ALL,Ridge,,0.12609,0.0048,,ablation
+2026-10-03 19:40,TV4,pre-processing4,feature4,ALL,GBR,,0.12117,0.00726,,ablation
+2026-10-03 19:40,TV4,pre-processing4,feature4,ALL + skew,Ridge,,0.12114,0.0055,,ablation
+2026-10-03 19:40,TV4,pre-processing4,feature4,ALL + skew,GBR,,0.12118,0.00722,,ablation
+2026-10-03 19:40,TV4,pre-processing4,feature4,ALL - total_sf,Ridge,,0.12614,0.00482,,ablation
+2026-10-03 19:40,TV4,pre-processing4,feature4,ALL - total_sf,GBR,,0.12225,0.00856,,ablation
+2026-10-03 19:40,TV4,pre-processing4,feature4,ALL - baths,Ridge,,0.12609,0.0048,,ablation
+2026-10-03 19:40,TV4,pre-processing4,feature4,ALL - baths,GBR,,0.12185,0.00721,,ablation
+2026-10-03 19:40,TV4,pre-processing4,feature4,ALL - age,Ridge,,0.12614,0.00483,,ablation
+2026-10-03 19:41,TV4,pre-processing4,feature4,ALL - age,GBR,,0.12118,0.00812,,ablation
+2026-10-03 19:41,TV4,pre-processing4,feature4,ALL - flags,Ridge,,0.12613,0.00497,,ablation
+2026-10-03 19:41,TV4,pre-processing4,feature4,ALL - flags,GBR,,0.12137,0.00725,,ablation
+2026-10-03 19:41,TV4,pre-processing4,feature4,ALL - interactions,Ridge,,0.12614,0.00477,,ablation
+2026-10-03 19:41,TV4,pre-processing4,feature4,ALL - interactions,GBR,,0.12255,0.00532,,ablation
+2026-10-03 19:47,TV4,feature_selection4,feature4,all,Ridge,,0.1208,0.00555,,
+2026-10-03 19:47,TV4,feature_selection4,feature4,lasso,Ridge,,0.11661,0.00492,,
+2026-10-03 19:47,TV4,feature_selection4,feature4,gbr_top50,Ridge,,0.11141,0.00587,,
+2026-10-03 19:47,TV4,feature_selection4,feature4,kbest25,Ridge,,0.14164,0.01188,,chọn trong fold
+2026-10-03 19:47,TV4,feature_selection4,feature4,kbest50,Ridge,,0.12934,0.01031,,chọn trong fold
+2026-10-03 19:47,TV4,feature_selection4,feature4,kbest100,Ridge,,0.12543,0.00569,,chọn trong fold
+2026-10-03 19:47,TV4,feature_selection4,feature4,kbest150,Ridge,,0.11759,0.00379,,chọn trong fold
+2026-10-03 19:47,TV4,feature_selection4,feature4,kbest200,Ridge,,0.11875,0.00436,,chọn trong fold
+2026-10-03 19:47,TV4,feature_selection4,feature4,kbest250,Ridge,,0.12166,0.00198,,chọn trong fold
+2026-10-03 19:47,TV4,feature_selection4,feature4,kbest293,Ridge,,0.1208,0.00555,,chọn trong fold
+2026-10-05 13:14,TV4,pre-processing4,feature4,base,Ridge,,0.12621,0.00504,,ablation
+2026-10-05 13:15,TV4,pre-processing4,feature4,base,GBR,,0.12248,0.00889,,ablation
+2026-10-05 13:15,TV4,pre-processing4,feature4,+total_sf,Ridge,,0.12622,0.00499,,ablation
+2026-10-05 13:15,TV4,pre-processing4,feature4,+total_sf,GBR,,0.12257,0.00667,,ablation
+2026-10-05 13:15,TV4,pre-processing4,feature4,+baths,Ridge,,0.12622,0.00503,,ablation
+2026-10-05 13:16,TV4,pre-processing4,feature4,+baths,GBR,,0.12234,0.00782,,ablation
+2026-10-05 13:16,TV4,pre-processing4,feature4,+age,Ridge,,0.1262,0.00499,,ablation
+2026-10-05 13:16,TV4,pre-processing4,feature4,+age,GBR,,0.12258,0.00923,,ablation
+2026-10-05 13:16,TV4,pre-processing4,feature4,+flags,Ridge,,0.12618,0.00486,,ablation
+2026-10-05 13:16,TV4,pre-processing4,feature4,+flags,GBR,,0.12305,0.00833,,ablation
+2026-10-05 13:16,TV4,pre-processing4,feature4,+interactions,Ridge,,0.12618,0.00504,,ablation
+2026-10-05 13:17,TV4,pre-processing4,feature4,+interactions,GBR,,0.12163,0.0076,,ablation
+2026-10-05 13:17,TV4,pre-processing4,feature4,ALL,Ridge,,0.12609,0.0048,,ablation
+2026-10-05 13:17,TV4,pre-processing4,feature4,ALL,GBR,,0.12117,0.00726,,ablation
+2026-10-05 13:17,TV4,pre-processing4,feature4,ALL + skew,Ridge,,0.12114,0.0055,,ablation
+2026-10-05 13:18,TV4,pre-processing4,feature4,ALL + skew,GBR,,0.12118,0.00722,,ablation
+2026-10-05 13:18,TV4,pre-processing4,feature4,ALL - total_sf,Ridge,,0.12614,0.00482,,ablation
+2026-10-05 13:18,TV4,pre-processing4,feature4,ALL - total_sf,GBR,,0.12225,0.00856,,ablation
+2026-10-05 13:18,TV4,pre-processing4,feature4,ALL - baths,Ridge,,0.12609,0.0048,,ablation
+2026-10-05 13:19,TV4,pre-processing4,feature4,ALL - baths,GBR,,0.12185,0.00721,,ablation
+2026-10-05 13:19,TV4,pre-processing4,feature4,ALL - age,Ridge,,0.12614,0.00483,,ablation
+2026-10-05 13:19,TV4,pre-processing4,feature4,ALL - age,GBR,,0.12118,0.00812,,ablation
+2026-10-05 13:19,TV4,pre-processing4,feature4,ALL - flags,Ridge,,0.12613,0.00497,,ablation
+2026-10-05 13:20,TV4,pre-processing4,feature4,ALL - flags,GBR,,0.12137,0.00725,,ablation
+2026-10-05 13:20,TV4,pre-processing4,feature4,ALL - interactions,Ridge,,0.12614,0.00477,,ablation
+2026-10-05 13:20,TV4,pre-processing4,feature4,ALL - interactions,GBR,,0.12255,0.00532,,ablation
+2026-10-05 13:23,TV4,feature_selection4,feature4,all,Ridge,,0.1208,0.00555,,
+2026-10-05 13:23,TV4,feature_selection4,feature4,lasso,Ridge,,0.11661,0.00492,,
+2026-10-05 13:23,TV4,feature_selection4,feature4,gbr_top50,Ridge,,0.11141,0.00587,,
+2026-10-05 13:23,TV4,feature_selection4,feature4,kbest25,Ridge,,0.14164,0.01188,,chọn trong fold
+2026-10-05 13:23,TV4,feature_selection4,feature4,kbest50,Ridge,,0.12934,0.01031,,chọn trong fold
+2026-10-05 13:23,TV4,feature_selection4,feature4,kbest100,Ridge,,0.12543,0.00569,,chọn trong fold
+2026-10-05 13:23,TV4,feature_selection4,feature4,kbest150,Ridge,,0.11759,0.00379,,chọn trong fold
+2026-10-05 13:23,TV4,feature_selection4,feature4,kbest200,Ridge,,0.11875,0.00436,,chọn trong fold
+2026-10-05 13:23,TV4,feature_selection4,feature4,kbest250,Ridge,,0.12166,0.00198,,chọn trong fold
+2026-10-05 13:23,TV4,feature_selection4,feature4,kbest293,Ridge,,0.1208,0.00555,,chọn trong fold
+2026-10-05 14:19,TV4,pre-processing4,feature4,base,Ridge,,0.12621,0.00504,,ablation
+2026-10-05 14:19,TV4,pre-processing4,feature4,base,GBR,,0.12248,0.00889,,ablation
+2026-10-05 14:19,TV4,pre-processing4,feature4,+total_sf,Ridge,,0.12622,0.00499,,ablation
+2026-10-05 14:19,TV4,pre-processing4,feature4,+total_sf,GBR,,0.12257,0.00667,,ablation
+2026-10-05 14:19,TV4,pre-processing4,feature4,+baths,Ridge,,0.12622,0.00503,,ablation
+2026-10-05 14:19,TV4,pre-processing4,feature4,+baths,GBR,,0.12234,0.00782,,ablation
+2026-10-05 14:19,TV4,pre-processing4,feature4,+age,Ridge,,0.1262,0.00499,,ablation
+2026-10-05 14:20,TV4,pre-processing4,feature4,+age,GBR,,0.12258,0.00923,,ablation
+2026-10-05 14:20,TV4,pre-processing4,feature4,+flags,Ridge,,0.12618,0.00486,,ablation
+2026-10-05 14:20,TV4,pre-processing4,feature4,+flags,GBR,,0.12305,0.00833,,ablation
+2026-10-05 14:20,TV4,pre-processing4,feature4,+interactions,Ridge,,0.12618,0.00504,,ablation
+2026-10-05 14:20,TV4,pre-processing4,feature4,+interactions,GBR,,0.12163,0.0076,,ablation
+2026-10-05 14:20,TV4,pre-processing4,feature4,ALL,Ridge,,0.12609,0.0048,,ablation
+2026-10-05 14:21,TV4,pre-processing4,feature4,ALL,GBR,,0.12117,0.00726,,ablation
+2026-10-05 14:21,TV4,pre-processing4,feature4,ALL + skew,Ridge,,0.12114,0.0055,,ablation
+2026-10-05 14:21,TV4,pre-processing4,feature4,ALL + skew,GBR,,0.12118,0.00722,,ablation
+2026-10-05 14:21,TV4,pre-processing4,feature4,ALL - total_sf,Ridge,,0.12614,0.00482,,ablation
+2026-10-05 14:21,TV4,pre-processing4,feature4,ALL - total_sf,GBR,,0.12225,0.00856,,ablation
+2026-10-05 14:21,TV4,pre-processing4,feature4,ALL - baths,Ridge,,0.12609,0.0048,,ablation
+2026-10-05 14:21,TV4,pre-processing4,feature4,ALL - baths,GBR,,0.12185,0.00721,,ablation
+2026-10-05 14:21,TV4,pre-processing4,feature4,ALL - age,Ridge,,0.12614,0.00483,,ablation
+2026-10-05 14:22,TV4,pre-processing4,feature4,ALL - age,GBR,,0.12118,0.00812,,ablation
+2026-10-05 14:22,TV4,pre-processing4,feature4,ALL - flags,Ridge,,0.12613,0.00497,,ablation
+2026-10-05 14:22,TV4,pre-processing4,feature4,ALL - flags,GBR,,0.12137,0.00725,,ablation
+2026-10-05 14:22,TV4,pre-processing4,feature4,ALL - interactions,Ridge,,0.12614,0.00477,,ablation
+2026-10-05 14:22,TV4,pre-processing4,feature4,ALL - interactions,GBR,,0.12255,0.00532,,ablation
+2026-10-05 14:25,TV4,feature_selection4,feature4,all,Ridge,,0.1208,0.00555,,
+2026-10-05 14:25,TV4,feature_selection4,feature4,lasso,Ridge,,0.11661,0.00492,,
+2026-10-05 14:25,TV4,feature_selection4,feature4,gbr_top50,Ridge,,0.11141,0.00587,,
+2026-10-05 14:25,TV4,feature_selection4,feature4,kbest25,Ridge,,0.14164,0.01188,,chọn trong fold
+2026-10-05 14:25,TV4,feature_selection4,feature4,kbest50,Ridge,,0.12934,0.01031,,chọn trong fold
+2026-10-05 14:25,TV4,feature_selection4,feature4,kbest100,Ridge,,0.12543,0.00569,,chọn trong fold
+2026-10-05 14:25,TV4,feature_selection4,feature4,kbest150,Ridge,,0.11759,0.00379,,chọn trong fold
+2026-10-05 14:25,TV4,feature_selection4,feature4,kbest200,Ridge,,0.11875,0.00436,,chọn trong fold
+2026-10-05 14:25,TV4,feature_selection4,feature4,kbest250,Ridge,,0.12166,0.00198,,chọn trong fold
+2026-10-05 14:25,TV4,feature_selection4,feature4,kbest293,Ridge,,0.1208,0.00555,,chọn trong fold
+2026-10-05 14:55,TV4,pre-processing5,feature5,all,Ridge,,0.12201,0.00612,,kiểm tra feature5
+2026-10-05 14:56,TV4,pre-processing5,feature5,all,GBR,,0.11963,0.00811,,kiểm tra feature5
+2026-10-05 15:32,TV4,improve,feature5,all,Blend,"{'TV2_ENet': 0.0, 'TV2_ENet_tuned': 0.0, 'TV2_GBR': 0.0, 'TV2_GBR_tuned': 0.41, 'TV2_KNN': 0.0, 'TV2_LR': 0.0, 'TV2_Lasso': 0.0, 'TV2_Lasso_tuned': 0.247, 'TV2_RF': 0.0, 'TV2_Ridge': 0.0, 'TV2_Ridge_tuned': 0.0, 'TV2_SVR': 0.181, 'TV3_MLP_baseline': 0.0, 'TV3_final': 0.161}",0.1074,0.00766,,
+2026-10-05 15:47,TV4,improve,feature5,all,Blend,"{'TV2_ENet': 0.0, 'TV2_ENet_tuned': 0.0, 'TV2_GBR': 0.0, 'TV2_GBR_tuned': 0.41, 'TV2_KNN': 0.0, 'TV2_LR': 0.0, 'TV2_Lasso': 0.0, 'TV2_Lasso_tuned': 0.247, 'TV2_RF': 0.0, 'TV2_Ridge': 0.0, 'TV2_Ridge_tuned': 0.0, 'TV2_SVR': 0.181, 'TV3_MLP_baseline': 0.0, 'TV3_final': 0.161}",0.1074,0.00766,0.12826,
+2026-10-05 15:51,TV4,improve,feature5,all,Blend,"{'TV2_ENet': 0.0, 'TV2_ENet_tuned': 0.0, 'TV2_GBR': 0.0, 'TV2_GBR_tuned': 0.41, 'TV2_KNN': 0.0, 'TV2_LR': 0.0, 'TV2_Lasso': 0.0, 'TV2_Lasso_tuned': 0.247, 'TV2_RF': 0.0, 'TV2_Ridge': 0.0, 'TV2_Ridge_tuned': 0.0, 'TV2_SVR': 0.181, 'TV3_MLP_baseline': 0.0, 'TV3_final': 0.161}",0.1074,0.00766,0.12826,

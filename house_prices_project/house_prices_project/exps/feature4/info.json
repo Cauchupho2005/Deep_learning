@@ -1,0 +1,13 @@
+{
+  "created": "2026-10-05 14:23",
+  "n_train": 1456,
+  "n_features": 293,
+  "notebook": "pre-processing4",
+  "member": "TV4",
+  "groups": [
+    "total_sf",
+    "baths",
+    "interactions"
+  ],
+  "skew": true
+}

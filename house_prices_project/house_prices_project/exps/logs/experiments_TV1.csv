@@ -1,0 +1,15 @@
+time,member,notebook,feature_set,selection,model,params,cv_rmse,cv_std,kaggle_score,note
+2026-10-05 14:05,TV1,pre-processing1,feature1,b1+b2+b3,Ridge,,0.12636,0.00483,,đo bước tiền xử lý
+2026-10-05 14:05,TV1,pre-processing1,feature1,b1+b2+b3,GBR,,0.12205,0.00953,,đo bước tiền xử lý
+2026-10-05 14:58,TV1,pre-processing1,feature1,b1+b2+b3,Ridge,,0.12636,0.00483,,đo bước tiền xử lý
+2026-10-05 14:58,TV1,pre-processing1,feature1,b1+b2+b3,GBR,,0.12205,0.00953,,đo bước tiền xử lý
+2026-10-05 15:01,TV1,pre-processing1,feature1,b1+b2+b3,Ridge,,0.12636,0.00483,,đo bước tiền xử lý
+2026-10-05 15:02,TV1,pre-processing1,feature1,b1+b2+b3,GBR,,0.12205,0.00953,,đo bước tiền xử lý
+2026-10-05 15:05,TV1,pre-processing1,feature1,base,Ridge,,0.14716,0.04194,,đo bước tiền xử lý
+2026-10-05 15:05,TV1,pre-processing1,feature1,base,GBR,,0.13037,0.02119,,đo bước tiền xử lý
+2026-10-05 15:06,TV1,pre-processing1,feature1,b1,Ridge,,0.14959,0.04476,,đo bước tiền xử lý
+2026-10-05 15:06,TV1,pre-processing1,feature1,b1,GBR,,0.1304,0.02181,,đo bước tiền xử lý
+2026-10-05 15:07,TV1,pre-processing1,feature1,b1+b2,Ridge,,0.12864,0.00683,,đo bước tiền xử lý
+2026-10-05 15:07,TV1,pre-processing1,feature1,b1+b2,GBR,,0.12218,0.00792,,đo bước tiền xử lý
+2026-10-05 15:08,TV1,pre-processing1,feature1,b1+b2+b3,Ridge,,0.12636,0.00483,,đo bước tiền xử lý
+2026-10-05 15:08,TV1,pre-processing1,feature1,b1+b2+b3,GBR,,0.12205,0.00953,,đo bước tiền xử lý

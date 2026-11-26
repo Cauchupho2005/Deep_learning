@@ -1,0 +1,14 @@
+{
+  "created": "2026-10-05 14:54",
+  "n_train": 1456,
+  "n_features": 262,
+  "notebook": "pre-processing5",
+  "member": "TV4",
+  "clean": "TV1: NaN theo ngữ nghĩa + loại ngoại lai + mã hóa thứ bậc",
+  "groups": [
+    "total_sf",
+    "baths",
+    "interactions"
+  ],
+  "skew": true
+}

@@ -1,0 +1,8 @@
+{
+  "created": "2026-10-05 14:16",
+  "n_train": 1460,
+  "n_features": 289,
+  "notebook": "pre-processing",
+  "member": "baseline",
+  "note": "mô tả ngắn thay đổi so với feature0"
+}
